@@ -1,0 +1,11 @@
+streamlit
+joblib
+numpy
+pandas
+matplotlib
+requests
+scikit-learn
+xgboost
+tensorflow
+shap
+reportlab
